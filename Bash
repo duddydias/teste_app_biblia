@@ -1,0 +1,5 @@
+flutter create biblia_memoria
+cd biblia_memoria
+# substitua pubspec.yaml e a pasta lib/ pelos arquivos abaixo
+flutter pub get
+flutter run
